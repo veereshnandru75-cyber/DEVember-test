@@ -1,6 +1,6 @@
 import { StatusBar } from 'expo-status-bar';
 import {ImageBackground, StyleSheet, Text, View, FlatList, ActivityIndicator } from 'react-native';
-import DayListItem from './src/components/core/DayListItem';
+import DayListItem from '../../src/components/core/DayListItem';
 import { useFonts, Inter_900Black } from '@expo-google-fonts/inter';
 import * as SplashScreen from 'expo-splash-screen';
 import { useEffect } from 'react';
