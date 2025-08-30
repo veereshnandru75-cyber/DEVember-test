@@ -1,6 +1,6 @@
 import { StatusBar } from 'expo-status-bar';
 import {ImageBackground, StyleSheet, Text, View, FlatList, ActivityIndicator } from 'react-native';
-import DayListItem from '../../src/components/core/DayListItem';
+import DayListItem from '@components/core/DayListItem';
 
 const days = [...Array(24)].map((val, index) => index + 1 );
 console.log(days);
