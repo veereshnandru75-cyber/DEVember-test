@@ -2,7 +2,7 @@ import { StatusBar } from 'expo-status-bar';
 import {ImageBackground, StyleSheet, Text, View, FlatList, ActivityIndicator } from 'react-native';
 import DayListItem from '@components/core/DayListItem';
 
-const days = [...Array(24)].map((val, index) => index + 1 );
+const days = [...Array(30)].map((val, index) => index + 1 );
 console.log(days);
 
 export default function HomeScreen() {
